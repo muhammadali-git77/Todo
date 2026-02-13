@@ -1,6 +1,6 @@
 const inputTitle = document.querySelector("#title");
 const inputDesc = document.querySelector("#desc");
-const inputBtn = document.querySelector("form");
+const form = document.querySelector("form");
 
 const list = document.querySelector("#todo-list");
 const template = document.querySelector("template");
@@ -23,7 +23,7 @@ function setObjects() {
   inputDesc.value = "";
 }
 
-inputBtn.addEventListener("submit", () => {
+form.addEventListener("submit", () => {
   setObjects();
   displayObjects();
 });
@@ -72,5 +72,3 @@ function checkLine(condition, item, title, desc, check) {
     localStorage.setItem("todoList", JSON.stringify(todoList));
   }
 }
-
-
